@@ -1,0 +1,75 @@
+body{
+    font-family: Arial;
+    background:#0f0d0d;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background:rgb(242, 239, 239);
+    width:320px;
+    text-align:center;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.profile-img{
+    width:100px;
+    border-radius:50%;
+    margin-bottom:10px;
+}
+
+h2{
+    margin:10px 0 5px;
+}
+
+h4{
+    color:gray;
+    font-weight:normal;
+}
+
+p{
+    font-size:14px;
+    color:#555;
+}
+
+.buttons{
+    margin-top:20px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    margin:5px;
+    transition:0.3s;
+}
+
+#followBtn{
+    background:#8ebddc;
+    color:white;
+}
+
+#followBtn:hover{
+    background:#0d5bd7;
+}
+
+.message{
+    background:#e1d3d3;
+}
+
+.message:hover{
+    background:#f9f6f6;
+}
+
+/* Responsive */
+
+@media(max-width:400px){
+    .card{
+        width:90%;
+    }
+}
